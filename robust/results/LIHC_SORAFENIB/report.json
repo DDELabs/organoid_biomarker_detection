@@ -1,0 +1,215 @@
+{
+  "cancer": "LIHC",
+  "drug": "SORAFENIB",
+  "model": "patient-derived organoids (LICOB)",
+  "notes": {
+    "model": "patient-derived organoids (LICOB)",
+    "targets": [
+      "BRAF",
+      "FGFR1",
+      "FLT1",
+      "FLT3",
+      "FLT4",
+      "KDR",
+      "KIT",
+      "PDGFRB",
+      "RAF1",
+      "RET",
+      "ZHX2"
+    ],
+    "network": "STRING v12 >= 700"
+  },
+  "versions": {
+    "current_ssgsea": {
+      "summary": {
+        "cancer": "LIHC",
+        "drug": "SORAFENIB",
+        "data": "current_ssgsea",
+        "organoids": 50,
+        "candidate_pathways": 167,
+        "patients_with_survival": 365,
+        "treated_patients": 26
+      },
+      "baseline_best": {
+        "ML": "Ridge",
+        "k": 6,
+        "logrank_p": 0.0032809315175452423
+      },
+      "baseline_k7_ridge_p": 0.1553866736574922,
+      "signature": {
+        "REACTOME_CS_DS_DEGRADATION": 0.2021,
+        "REACTOME_DOWNREGULATION_OF_ERBB2_ERBB3_SIGNALING": 0.1927
+      },
+      "robust": {
+        "n_treated": 26,
+        "events": 15,
+        "logrank_p": 0.024950326340971996,
+        "os5_responder": 0.1730769230769231,
+        "os5_nonresponder": 0.3516483516483517,
+        "c_index": 0.225130890052356,
+        "adj_covariates": "stage_III,age,sex",
+        "cox_HR": 0.45055764079452826,
+        "cox_p": 0.01945091003357078,
+        "adj_HR": 0.3885074172067071,
+        "adj_HR_low": 0.1827661042092156,
+        "adj_HR_high": 0.8258534254899089,
+        "adj_p": 0.014000023590567937,
+        "adj_n": 25,
+        "prognostic_HR_untreated": 0.7922039002749807,
+        "prognostic_p": 0.024136101412722467,
+        "interaction_HR": 1.0241648507070091,
+        "interaction_p": 0.9408442815556116
+      },
+      "robust_precise_aligned": {
+        "n_treated": 26,
+        "events": 15,
+        "logrank_p": 0.024950326340971996,
+        "os5_responder": 0.1730769230769231,
+        "os5_nonresponder": 0.3516483516483517,
+        "c_index": 0.2198952879581152,
+        "adj_covariates": "stage_III,age,sex",
+        "cox_HR": 0.4643339735594481,
+        "cox_p": 0.022456571592534138,
+        "adj_HR": 0.41593204171403303,
+        "adj_HR_low": 0.1995330210899779,
+        "adj_HR_high": 0.8670217209130079,
+        "adj_p": 0.019247411456905773,
+        "adj_n": 25,
+        "prognostic_HR_untreated": 0.7941330393575304,
+        "prognostic_p": 0.025662441513197704,
+        "interaction_HR": 1.0198331984978608,
+        "interaction_p": 0.9521734079300613
+      }
+    },
+    "current_rank": {
+      "summary": {
+        "cancer": "LIHC",
+        "drug": "SORAFENIB",
+        "data": "current_rank",
+        "organoids": 50,
+        "candidate_pathways": 167,
+        "patients_with_survival": 365,
+        "treated_patients": 26
+      },
+      "baseline_best": {
+        "ML": "Ridge",
+        "k": 4,
+        "logrank_p": 0.009647702863926253
+      },
+      "baseline_k7_ridge_p": 0.13400147529530113,
+      "signature": {
+        "REACTOME_AMINO_ACID_TRANSPORT_ACROSS_THE_PLASMA_MEMBRANE": -0.2538,
+        "REACTOME_CS_DS_DEGRADATION": 0.1747
+      },
+      "robust": {
+        "n_treated": 26,
+        "events": 15,
+        "logrank_p": 0.011810409897905157,
+        "os5_responder": 0.0,
+        "os5_nonresponder": 0.38888888888888895,
+        "c_index": 0.25654450261780104,
+        "adj_covariates": "stage_III,age,sex",
+        "cox_HR": 0.6033544438114451,
+        "cox_p": 0.06037705494090368,
+        "adj_HR": 0.3893195530496871,
+        "adj_HR_low": 0.16165641346228904,
+        "adj_HR_high": 0.9376040896896803,
+        "adj_p": 0.03541037804701511,
+        "adj_n": 25,
+        "prognostic_HR_untreated": 0.662376055555855,
+        "prognostic_p": 1.9209731012361804e-05,
+        "interaction_HR": 1.4488320253541191,
+        "interaction_p": 0.21238198470585656
+      },
+      "robust_precise_aligned": {
+        "n_treated": 26,
+        "events": 15,
+        "logrank_p": 0.011810409897905157,
+        "os5_responder": 0.0,
+        "os5_nonresponder": 0.38888888888888895,
+        "c_index": 0.24083769633507854,
+        "adj_covariates": "stage_III,age,sex",
+        "cox_HR": 0.6191484924754072,
+        "cox_p": 0.06557291726404123,
+        "adj_HR": 0.38018891912034597,
+        "adj_HR_low": 0.15640862767830163,
+        "adj_HR_high": 0.9241409273099155,
+        "adj_p": 0.0328386533578098,
+        "adj_n": 25,
+        "prognostic_HR_untreated": 0.6637997126906607,
+        "prognostic_p": 1.8090587236204523e-05,
+        "interaction_HR": 1.4562240686097148,
+        "interaction_p": 0.1899582850950925
+      }
+    }
+  },
+  "organoid_cv": {
+    "robust_loocv_spearman": 0.10607442977190876,
+    "robust_loocv_p": 0.46346049540097306,
+    "baseline_loocv_spearman": 0.2740456182472989,
+    "baseline_loocv_p": 0.05412566526309256
+  },
+  "permutation": {
+    "n": 500,
+    "robust_adjHR_empirical_p": 0.9500998003992016,
+    "robust_logrank_empirical_p": 0.11177644710578842,
+    "baseline_min_p_observed": 0.0032809315175452,
+    "baseline_min_p_empirical_p": 0.24550898203592814
+  },
+  "fragility": {
+    "jackknife_HR_gt1_fraction": 0.0,
+    "jackknife_HR_range": [
+      0.3701380495078859,
+      0.8369538785204058
+    ],
+    "bootstrap_HR_CI95": [
+      0.02002124211653808,
+      0.9632736487265293
+    ],
+    "bootstrap_HR_gt1_fraction": 0.025,
+    "cutoff_sensitivity": {
+      "-1.0": {
+        "n_pathways": 184,
+        "signature": [
+          "REACTOME_CS_DS_DEGRADATION"
+        ],
+        "adj_HR": 0.8369538785204058,
+        "adj_p": 0.49501089578857493
+      },
+      "-1.2816": {
+        "n_pathways": 167,
+        "signature": [
+          "REACTOME_DOWNREGULATION_OF_ERBB2_ERBB3_SIGNALING",
+          "REACTOME_CS_DS_DEGRADATION"
+        ],
+        "adj_HR": 0.388510085724837,
+        "adj_p": 0.014000463797652756
+      },
+      "-1.645": {
+        "n_pathways": 147,
+        "signature": [
+          "REACTOME_DOWNREGULATION_OF_ERBB2_ERBB3_SIGNALING",
+          "REACTOME_CS_DS_DEGRADATION"
+        ],
+        "adj_HR": 0.3919090402956644,
+        "adj_p": 0.014572332670654043
+      }
+    }
+  },
+  "robust_pathways": [],
+  "supported_pathways": [
+    "REACTOME_CS_DS_DEGRADATION",
+    "REACTOME_DOWNREGULATION_OF_ERBB2_ERBB3_SIGNALING",
+    "REACTOME_TIE2_SIGNALING",
+    "REACTOME_SIGNAL_REGULATORY_PROTEIN_SIRP_FAMILY_INTERACTIONS"
+  ],
+  "verdict": {
+    "permutation_significant": false,
+    "direction_consistent_all_versions": false,
+    "predictive_interaction_p_lt_0.1": false,
+    "events_in_treated": 15,
+    "adequately_powered": false,
+    "direction": "reversed (resistant score -> better survival)",
+    "signature_status": "not supported"
+  }
+}
